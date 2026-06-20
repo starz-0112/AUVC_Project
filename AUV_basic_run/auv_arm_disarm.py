@@ -9,7 +9,6 @@ class ArmDisarm(Node):
         self.client = self.create_client(SetBool, "/arming")
         self.get_logger().info("Arm/Disarm node initialized.")
 
-        
 
     def arm(self, boolean_value=True):
         while not self.client.wait_for_service(timeout_sec=1.0):
@@ -33,6 +32,7 @@ def main(args=None):
     rclpy.init(args=args)
     node = ArmDisarm()
     node.arm(True)
+    
     try:
         while rclpy.ok():
             rclpy.spin_once(node, timeout_sec=0.1)
