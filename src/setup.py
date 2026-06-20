@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'bwsi_team'
+package_name = 'auv_run'
 
 setup(
     name=package_name,
@@ -14,14 +14,13 @@ setup(
     install_requires=['setuptools'],
     zip_safe=True,
     maintainer='blue',
-    maintainer_email='ayan.k.ahmaad01@gmail.com',
+    maintainer_email='zguo011235@gmail.com',
     description='TODO: Package description',
     license='TODO: License declaration',
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'arm_disarm = bwsi_team.arm_disarm:main',
-            'auv_movement = bwsi_team.auv_movement:main',
+            'arm_disarm = auv_run.auv_arm_disarm:main',
         ],
     },
 )
